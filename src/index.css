@@ -1,0 +1,237 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Caveat", cursive, system-ui, sans-serif;
+  --font-sans: "Kalam", cursive, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #1a140f;
+    color: #231a13;
+    font-family: var(--font-sans);
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-hand {
+  font-family: var(--font-sans);
+}
+
+.font-mono-nums {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* ==================== Tactile DIY Paper & Cardboard Surfaces ==================== */
+
+/* Warm sketchbook paper with subtle organic fiber grain & crisp ink shadow */
+.diy-paper {
+  background-color: #f6efe0;
+  background-image:
+    radial-gradient(ellipse at 14% 12%, rgba(255, 252, 244, 0.72) 0%, transparent 55%),
+    radial-gradient(ellipse at 86% 88%, rgba(196, 168, 125, 0.22) 0%, transparent 60%),
+    repeating-linear-gradient(
+      0deg,
+      rgba(120, 96, 68, 0.025) 0px,
+      rgba(120, 96, 68, 0.025) 1px,
+      transparent 1px,
+      transparent 4px
+    );
+  color: #231a13;
+  border: 1.5px solid #3c2e22;
+  box-shadow:
+    4px 5px 0 rgba(26, 20, 15, 0.34),
+    0 12px 28px rgba(15, 10, 6, 0.28);
+}
+
+/* Notebook ruled paper variant (for Mission Reports & Sketchbook sheets) */
+.diy-ruled-paper {
+  background-color: #f7f0e2;
+  background-image:
+    linear-gradient(90deg, transparent 34px, rgba(184, 62, 54, 0.2) 34px, rgba(184, 62, 54, 0.2) 35.5px, transparent 35.5px),
+    repeating-linear-gradient(
+      180deg,
+      transparent 0px,
+      transparent 27px,
+      rgba(74, 110, 148, 0.14) 27px,
+      rgba(74, 110, 148, 0.14) 28px
+    );
+  color: #231a13;
+  border: 1.5px solid #3c2e22;
+  box-shadow:
+    4px 5px 0 rgba(26, 20, 15, 0.34),
+    0 12px 28px rgba(15, 10, 6, 0.28);
+}
+
+/* Subtle millimeter craft grid paper (for the Weapon Workbench dock) */
+.diy-grid-paper {
+  background-color: #f5eedf;
+  background-image:
+    linear-gradient(rgba(82, 112, 134, 0.1) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(82, 112, 134, 0.1) 1px, transparent 1px);
+  background-size: 20px 20px;
+  color: #231a13;
+  border: 1.5px solid #3c2e22;
+  box-shadow:
+    3px 4px 0 rgba(26, 20, 15, 0.32),
+    0 10px 24px rgba(15, 10, 6, 0.26);
+}
+
+/* Kraft corrugated cardboard tag (compact HUD corners & slot tabs) */
+.diy-cardboard {
+  background-color: #dfc194;
+  background-image:
+    repeating-linear-gradient(
+      0deg,
+      rgba(110, 74, 38, 0.075) 0px,
+      rgba(110, 74, 38, 0.075) 2px,
+      rgba(255, 246, 228, 0.06) 2px,
+      rgba(255, 246, 228, 0.06) 5px
+    ),
+    radial-gradient(ellipse at 18% 15%, rgba(255, 248, 232, 0.26) 0%, transparent 55%);
+  color: #1f160f;
+  border: 1.5px solid #4a3521;
+  box-shadow:
+    3px 3px 0 rgba(24, 17, 11, 0.38),
+    inset 0 1px 0 rgba(255, 248, 235, 0.38);
+}
+
+/* Pale yellow pinned sticky note */
+.diy-sticky {
+  background-color: #f5e6a8;
+  background-image: linear-gradient(180deg, rgba(255, 250, 224, 0.5) 0%, rgba(226, 198, 110, 0.18) 100%);
+  color: #231a13;
+  border: 1.5px solid #594423;
+  box-shadow: 2px 3px 0 rgba(26, 20, 15, 0.24);
+}
+
+/* Tactile paper index card inside workbench / menus */
+.diy-card {
+  background-color: #fbf6ea;
+  border: 1.5px solid #6e5945;
+  box-shadow: 2px 2px 0 rgba(35, 26, 19, 0.18);
+  transition: transform 140ms cubic-bezier(0.16, 1, 0.3, 1), border-color 140ms ease, background-color 140ms ease;
+}
+
+.diy-card:hover {
+  border-color: #231a13;
+  background-color: #fffcf5;
+  transform: translateY(-1px);
+}
+
+.diy-card-active {
+  background-color: #f5e2a6;
+  border: 1.5px solid #231a13;
+  box-shadow: 2px 2px 0 #231a13;
+}
+
+/* Hand-inked tactile buttons */
+.diy-btn-primary {
+  background-color: #e6b84c;
+  color: #1e150e;
+  border: 2px solid #231a13;
+  box-shadow: 3px 3px 0 #231a13;
+  transition: transform 120ms cubic-bezier(0.16, 1, 0.3, 1), background-color 120ms ease;
+}
+
+.diy-btn-primary:hover {
+  background-color: #efc660;
+  transform: translate(-1px, -1px);
+}
+
+.diy-btn-primary:active {
+  transform: translate(1px, 1px);
+}
+
+.diy-btn-secondary {
+  background-color: #efe4ce;
+  color: #231a13;
+  border: 1.5px solid #3c2e22;
+  box-shadow: 2px 2px 0 rgba(35, 26, 19, 0.55);
+  transition: transform 120ms cubic-bezier(0.16, 1, 0.3, 1), background-color 120ms ease;
+}
+
+.diy-btn-secondary:hover {
+  background-color: #faf3e4;
+  transform: translate(-1px, -1px);
+}
+
+.diy-btn-secondary:active {
+  transform: translate(1px, 1px);
+}
+
+.diy-btn-danger {
+  background-color: #b82924;
+  color: #faf4e8;
+  border: 2px solid #231a13;
+  box-shadow: 2px 2px 0 #231a13;
+  transition: transform 120ms cubic-bezier(0.16, 1, 0.3, 1), background-color 120ms ease;
+}
+
+.diy-btn-danger:hover {
+  background-color: #cc322c;
+  transform: translate(-1px, -1px);
+}
+
+/* Custom range input styled like a wooden craft ruler */
+input[type="range"].craft-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 8px;
+  border-radius: 2px;
+  background-color: #d7b27b;
+  background-image: repeating-linear-gradient(
+    90deg,
+    rgba(35, 26, 19, 0.45) 0px,
+    rgba(35, 26, 19, 0.45) 1px,
+    transparent 1px,
+    transparent 8px
+  );
+  border: 1.5px solid #3c2e22;
+  outline: none;
+}
+
+input[type="range"].craft-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 16px;
+  height: 18px;
+  border-radius: 2px;
+  background: #b82924;
+  border: 2px solid #231a13;
+  cursor: pointer;
+}
+
+input[type="range"].craft-slider::-moz-range-thumb {
+  width: 16px;
+  height: 18px;
+  border-radius: 2px;
+  background: #b82924;
+  border: 2px solid #231a13;
+  cursor: pointer;
+}
+
+/* Clean paper-friendly thin scrollbar for parts list */
+.diy-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+.diy-scroll::-webkit-scrollbar-track {
+  background: rgba(60, 46, 34, 0.08);
+}
+.diy-scroll::-webkit-scrollbar-thumb {
+  background: rgba(60, 46, 34, 0.38);
+  border-radius: 2px;
+}

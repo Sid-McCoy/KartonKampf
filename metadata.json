@@ -1,0 +1,6 @@
+{
+  "name": "KartonKampf",
+  "description": "Ein Three.js First-Person-Shooter in einer handgebastelten Karton-Werkstatt mit Gegner-KI, drei Bastel-Waffen und Wellen-Überleben.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
